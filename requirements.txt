@@ -1,0 +1,9 @@
+# Dashboard Generator Dependencies
+
+# Core dependencies
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel file support
+reportlab>=4.0.0  # PDF generation
+
+# Optional dependencies for enhanced functionality
+Pillow>=10.0.0  # Image processing for logos

@@ -1,0 +1,13 @@
+metric_name,value,description,chart_data,chart_type,sentiment
+Total Impressions,2.4M,Total social media impressions across all platforms,"100000,150000,180000,200000,240000",line,positive
+Engagement Rate,4.8%,Average engagement rate across all campaigns,"3.2,3.8,4.1,4.5,4.8",line,positive
+Website Visits,45.2K,Unique visitors to campaign landing page,"5000,8000,12000,15000,5200",line,positive
+Click-Through Rate,3.2%,Campaign CTR performance,"2.1,2.5,2.8,3.0,3.2",line,positive
+Conversions,1834,Total conversion events,"200,350,450,534,300",bar,positive
+Cost Per Click,$1.24,Average CPC across all channels,"1.50,1.40,1.35,1.28,1.24",line,positive
+Social Shares,8924,Total social media shares,"1200,1800,2100,1924,1900",bar,positive
+Video Views,156K,Total video content views,"20000,30000,40000,36000,30000",line,positive
+Email Open Rate,28.4%,Campaign email open rate,"24.5,25.8,27.2,28.1,28.4",line,positive
+Lead Generation,542,New leads generated,"80,120,150,142,50",bar,positive
+Brand Mentions,3247,Mentions across social platforms,"450,680,890,847,380",line,positive
+Positive Sentiment,72%,Percentage of positive brand sentiment,"68,69,70,71,72",line,positive
